@@ -108,3 +108,19 @@ luaScript: "~/.config/pulse-ring/pulse-ring.lua"
 ```
 
 详见 [Lua 插件](./Lua-插件)。
+
+
+## 壁纸引擎配置
+
+见 [壁纸引擎](./壁纸引擎)。
+
+```qml
+imageWallpaper: "~/Pictures/壁纸.jpg"
+imageWallpaperMode: "cover"          // cover / contain / stretch
+videoWallpaper: "~/Videos/壁纸.mp4"  // 视频壁纸
+videoWallpaperAudio: true            // 视频是否出声
+wallpapers: ["~/Pictures/壁纸.jpg", "~/Videos/壁纸.mp4"]  // 轮播（图/视频混排）
+wallpaperInterval: 10                // 轮换间隔秒
+wallpaperTransition: 1.5             // 过渡秒
+wallpaperTransitionEffect: "crosszoom"  // 50+ 种过渡效果
+```
